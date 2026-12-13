@@ -1,0 +1,49 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "今世浪華醫家名鑑 前編（山田左近，1845） / Konsei Naniwa ika meikan, zenpen (Directory of Osaka Medical Practitioners, 1845) - Osaka Metropolitan University Library, Sugimoto (Mori Collection), NIJL",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "Compiled by Yamada Sakon in Kōka 2 (1845), Konsei Naniwa ika meikan, zenpen (Directory of Osaka Medical Practitioners, First Part) is a late-Edo directory held in the Mori Collection of Osaka Metropolitan University Library, Sugimoto, and digitized through the National Institute of Japanese Literature (NIJL 100047001; shelfmark 281.036YAM). Arranged by urban districts, the work identifies medical practitioners by name, address, specialty or affiliation, alongside crests, raincoat signs and color labels. Its preface and legend explain the directory's arrangement. It supports research in Japanese medical history, historical medical professions, urban geography, prosopography and the cultures of Chinese- and Dutch-style medicine.\n\nThe dataset transcribes all 44 official original-size canvases of this volume, including 41 spreads (82 interior page faces). It records 287 physical name cards and separately identified prefatory and documentary text in 364 source-linked units. Structured JSON exposes names, addresses, specialties, affiliations and sign-text fields; diplomatic and reading-order TXT, TEI P5 XML, source-mark TSV and version citation metadata accompany it. Historical kanji, kana, reading marks and recognizable graphic text remain linked to the image regions; uncertain text or gaps are marked. This is an AI-assisted two-reading and image-adjudicated edition, not a human double-collated or expert-certified transcription.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "Japanese Medical History",
+    "醫師名錄",
+    "Medical Directories",
+    "大阪",
+    "Osaka",
+    "江戶時代",
+    "Edo Period",
+    "醫療職業",
+    "Medical Professions",
+    "都市史",
+    "Urban History",
+    "歷史地理",
+    "Historical Geography",
+    "人物誌",
+    "Prosopography",
+    "漢方醫學",
+    "Kampo Medicine",
+    "蘭方醫學",
+    "Rangaku",
+    "眼科史",
+    "History of Ophthalmology",
+    "外科史",
+    "History of Surgery",
+    "醫療圖紋",
+    "Medical Heraldry",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25151422",
+  "url": "https://doi.org/10.5281/zenodo.25151422"
+}

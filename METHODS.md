@@ -1,0 +1,9 @@
+# 方法及品質界線 / Methods and review limits
+
+先以館目、原書題簽、紀年及已核實館方利用條件確認指定版及範圍，固定 IIIF manifest、44 幅原圖、順序與 SHA-256。本機 Apple Vision 產生 OCR 候選；因書體、直排、密排、紋章與小字，OCR 候選僅供參考，以直接視讀為文字證據。另在隔離工作脈絡中使用同一原圖而未見初錄或 OCR 候選，進行完整第二軌辨讀。兩軌各自固定後按物理葉、卡及文字欄對齊，第三軌逐區原圖覆核所有差異及高風險相同讀法，逐處留存決策、候選與缺字。不同版面及兩名共享格避免拆成虛構單人。原圖中圖文、復印透字、藏書印、原假名與訓讀符號分層；原件每葉定位，不宣稱精確逐字座標。
+
+工程驗收涵蓋原圖範圍與雜湊、兩軌獨立證據身份、全部對齊裁決、欄位與原貌字串一致性、疑讀及缺口位置、TXT／JSON／TSV／TEI 字元與順序、TEI P5 schema 與 CFF 引用格式。AI 一致、工程驗收、DOI 不證明讀字正確；沒有真人全文雙校、專家審定、同儕審查或字準確率量測。原生實際模型、effort 與 token 計數未知，不當成零。未公開原掃描、原圖裁片、專用程式、提示或完整私人紀錄，不宣稱可以完整重跑由影像到文字的方法。
+
+After source- and rights-side checks, the edition fixed the official IIIF sequence and hashes. Local Apple Vision generated OCR candidates but the vertical print, decorative marks and small type required visual reading. Separate image-reading contexts produced and fixed two source observations; the second saw the source imagery, not the first text or OCR. Their units were physically aligned, then independently compared to original image regions and adjudicated, including differences, omissions and high-risk agreements. Uncertainty and true gaps remain explicit. The transcriptions, source marks and physical card fields use the same adjudicated text, rather than a consensus or modernized reconstruction.
+
+Engineering validation covered the reviewed source coverage, immutable input identity and receipts, structural field/text consistency, exact uncertainty and gap anchors, UTF-8 and TXT/JSON/TSV/TEI order, TEI P5 and CFF schemas and archive checksums. It establishes neither expert-certified legibility nor measured character accuracy. There was no human full double collation, subject expert adjudication, peer review or CER measurement. Actual native model identity, reasoning effort and token counters are unknown. Source scans and crops, private prompts, specialized recognition scripts and complete private work records are not distributed. No fully reproducible image-to-text pipeline is claimed.
